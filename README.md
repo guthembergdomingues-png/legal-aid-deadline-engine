@@ -28,5 +28,5 @@ Este projeto faz parte de uma iniciativa de desenvolvimento de ferramentas de ap
 ---
 
 ## 👨‍💻 Autor
-**Guthemberg Domingues**  
+**Guthemberg B.Domingues**  
 *Portfólio de Inovação Tecnológica e Eficiência Aplicada ao Sistema de Justiça.*
